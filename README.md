@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,215 · **Forks**: 398 · **Open issues**: 171 · **Contributors**: 30
+- **Stars**: 6,215 · **Forks**: 399 · **Open issues**: 171 · **Contributors**: 30
 
 ## Totals (cumulative)
 
@@ -57,35 +57,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-03 | 1 | 0 | 0 | 0 | 1 | 12 |
-| 90d | 2026-09-03 | 1 | 0 | 1 | 0 | 1 | 21 |
-| last180d | 2026-06-05 | 2 | 0 | 1 | 0 | 1 | 29 |
-| 360d | 2025-12-07 | 2 | 2 | 2 | 1 | 1 | 63 |
-| last720d | 2024-12-12 | 2 | 4 | 6 | 2 | 10 | 142 |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 1 | 0 | 0 | 0 | 1 | 12 |
+| 90d | 2026-09-05 | 1 | 0 | 1 | 0 | 1 | 21 |
+| last180d | 2026-06-07 | 2 | 0 | 1 | 0 | 1 | 29 |
+| 360d | 2025-12-09 | 2 | 2 | 2 | 1 | 1 | 63 |
+| last720d | 2024-12-14 | 2 | 4 | 6 | 2 | 10 | 142 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [siege-4.2.2.tar.gz](https://github.com/JoeDog/siege/releases/download/4.2.2/siege-4.2.2.tar.gz) | 532.4 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **100** distros on [repology.org](https://repology.org/project/siege). **9** are ✅ on the latest upstream release, **67** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.1.7` | ⚠️ outdated |
-| Debian 14 | `4.1.7` | ⚠️ outdated |
-| Debian 13 | `4.1.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.1.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.0.7` | ⚠️ outdated |
-| Arch | `4.2.0` | ⚠️ outdated |
-| Homebrew | `4.2.2` | ✅ latest |
-| Fedora rawhide | `4.1.7` | ⚠️ outdated |
-| Nix unstable | `4.2.2` | ✅ latest |
-| openSUSE Tumbleweed | `4.2.2` | ✅ latest |
 
 ## Improve this data
 
@@ -96,4 +79,4 @@ Install metadata for siege lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:38:08Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:44:39Z._
